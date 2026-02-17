@@ -1,0 +1,9 @@
+D:\School\Project C#\HomeWork\HomeWork\bin\Debug\HomeWork.exe.config
+D:\School\Project C#\HomeWork\HomeWork\bin\Debug\HomeWork.exe
+D:\School\Project C#\HomeWork\HomeWork\bin\Debug\HomeWork.pdb
+D:\School\Project C#\HomeWork\HomeWork\obj\Debug\HomeWork.csprojAssemblyReference.cache
+D:\School\Project C#\HomeWork\HomeWork\obj\Debug\HomeWork.Form1.resources
+D:\School\Project C#\HomeWork\HomeWork\obj\Debug\HomeWork.Properties.Resources.resources
+D:\School\Project C#\HomeWork\HomeWork\obj\Debug\HomeWork.csproj.GenerateResource.cache
+D:\School\Project C#\HomeWork\HomeWork\obj\Debug\HomeWork.exe
+D:\School\Project C#\HomeWork\HomeWork\obj\Debug\HomeWork.pdb
